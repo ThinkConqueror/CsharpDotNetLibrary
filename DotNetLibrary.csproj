@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="05Collections\Arrays\" />
+    <Folder Include="05Collections\Lists\" />
+    <Folder Include="05Collections\Dictionarys\" />
+    <Folder Include="05Collections\HashSet\" />
+    <Folder Include="05Collections\LinkedList\" />
+    <Folder Include="05Collections\IEnumerableVsICollectionVsList\" />
+    <Folder Include="05Collections\Stack\" />
+    <Folder Include="05Collections\Queue\" />
+    <Folder Include="07DelegatesEventsLambda\Delegates\" />
+    <Folder Include="07DelegatesEventsLambda\FuncActionPredicate\" />
+    <Folder Include="07DelegatesEventsLambda\Events\" />
+    <Folder Include="16Interview_QA\Basics\" />
+    <Folder Include="16Interview_QA\Intermediate\" />
+    <Folder Include="16Interview_QA\Advanced\" />
+    <Folder Include="16Interview_QA\CodingProblems\" />
+    <Folder Include="16Interview_QA\ScenarioBased\" />
+    <Folder Include="MiniProjects\BankingSystem\" />
+    <Folder Include="MiniProjects\EmployeeManagement\" />
+    <Folder Include="MiniProjects\InventoryManagement\" />
+    <Folder Include="MiniProjects\NotificationSystem\" />
+  </ItemGroup>
+
+</Project>
